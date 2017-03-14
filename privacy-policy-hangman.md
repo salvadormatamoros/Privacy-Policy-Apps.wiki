@@ -13,7 +13,7 @@
 
 <p>Hangman LUSAMASOFT use Google Admob advertising network.
 For more information aobut the privacy policies of Google Admob you can access the following link:
-http://www.google.com/policies/privacy/partners.</p>
+<a href="http://www.google.com/policies/privacy/partners">http://www.google.com/policies/privacy/partners</a></p>
 
 <p><strong>[Contact us]</strong></p>
 
